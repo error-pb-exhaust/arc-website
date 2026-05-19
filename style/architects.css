@@ -8,3 +8,33 @@
   font-style: normal;
   
 }
+
+.display-flex{
+    display: flex;
+}
+.navbar{
+    justify-content: space-between;
+}
+
+.nav-items{
+    
+    list-style:none;
+    margin-right: 30px;
+
+}
+.bg-light{
+    background-color: rgba(255,144,14,0.1);
+    
+
+}
+.text-gray{
+    color: #424242;
+
+}
+.text-light-gray{
+    color: #727272;
+}
+.navbar,.banner {
+    max-width: 1440px;
+    margin: 0 auto;
+}
