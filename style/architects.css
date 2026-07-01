@@ -32,7 +32,9 @@ color: #FF900E;
 }
 .bg-light{
     background-color: rgba(255,144,14,0.1);
-    
+
+}
+.text-primary{
 
 }
 .text-gray{
@@ -123,5 +125,8 @@ main>section{
 @media screen and (min-width:576px) and (max-width:992px) {
     .teams{
         flex-direction: column;
+    }
+    .our-features{
+        margin: 50px auto;
     }
 }
